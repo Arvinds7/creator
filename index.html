@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TubeMentor AI — Your YouTube Growth Team</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAV
+  ══════════════════════════════════════════ -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#" class="logo" onclick="showPage('landing')">
+        <span class="logo-icon">▶</span>
+        TubeMentor <span class="logo-ai">AI</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-actions" id="navActions">
+        <button class="btn btn-ghost" onclick="openLogin('login')">Log In</button>
+        <button class="btn btn-primary" onclick="openSignup('signup')">Get Started Free</button>
+      </div>
+      <button class="nav-user-btn hidden" id="navUserBtn" onclick="showPage('dashboard')">
+        <span class="user-avatar" id="navAvatar">C</span>
+        <span id="navUsername">Creator</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: LANDING
+  ══════════════════════════════════════════ -->
+  <main id="page-landing" class="page active">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          AI-Powered Growth Engine
+        </div>
+        <h1 class="hero-title">
+          Your Personal<br/>
+          <span class="gradient-text">YouTube Growth</span><br/>
+          Team — 24/7
+        </h1>
+        <p class="hero-sub">
+          TubeMentor AI analyzes your channel every day and tells you exactly what to upload, when to post, and how to grow — no team required.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary btn-xl pulse-ring" onclick="openSignup('signup')">
+            Connect Your Channel Free
+          </button>
+
+          <button class="btn btn-ghost btn-xl" onclick="openLogin('login')">
+            Already registered? Sign In
+          </button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>50K+</strong><span>Creators</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><strong>2.4B+</strong><span>Views Analyzed</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><strong>Daily</strong><span>AI Reports</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit-ring ring-1"></div>
+        <div class="orbit-ring ring-2"></div>
+        <div class="orbit-ring ring-3"></div>
+        <div class="hero-card card-main">
+          <div class="card-header">
+            <span class="card-icon">📊</span>
+            <span>Today's AI Report</span>
+            <span class="live-badge">LIVE</span>
+          </div>
+          <div class="card-score">
+            <div class="score-ring">
+              <svg viewBox="0 0 80 80">
+                <circle cx="40" cy="40" r="34" class="score-bg"/>
+                <circle cx="40" cy="40" r="34" class="score-fill" stroke-dasharray="156 214" stroke-dashoffset="30"/>
+              </svg>
+              <span class="score-num">78</span>
+            </div>
+            <div class="score-meta">
+              <p class="score-label">Growth Score</p>
+              <p class="score-sub">+6 from yesterday</p>
+            </div>
+          </div>
+          <div class="card-tasks">
+            <div class="task good">✅ Shorts views +15%</div>
+            <div class="task warn">⚠️ Drop-off after 10s</div>
+            <div class="task tip">💡 Stronger hook needed</div>
+          </div>
+        </div>
+        <div class="hero-card card-float card-float-1">
+          <span>🔥</span> Trending: Sigma Edit
+        </div>
+        <div class="hero-card card-float card-float-2">
+          <span>📬</span> Best time: 7PM today
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="section-inner">
+        <p class="section-eye">What TubeMentor Does</p>
+        <h2 class="section-title">Everything Your Channel<br/>Needs to Grow</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">📋</div>
+            <h3>Daily AI Report</h3>
+            <p>Every morning, get a full analysis of what worked, what didn't, and exactly what to fix today.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎬</div>
+            <h3>Video Analyzer</h3>
+            <p>Paste any video link. AI scores your title, thumbnail, tags, and SEO — with specific improvement tips.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>AI Content Planner</h3>
+            <p>Get a full daily, weekly, and monthly upload calendar tailored to your niche and audience.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔥</div>
+            <h3>Trend Finder</h3>
+            <p>Scans YouTube trends, Google Trends, and viral Shorts to surface what to create right now.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">✍️</div>
+            <h3>AI Script Generator</h3>
+            <p>Enter a topic. Get a full script with hooks, captions, CTA, and hashtags — ready to shoot.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🖼️</div>
+            <h3>Thumbnail Coach</h3>
+            <p>Upload your thumbnail image. AI suggests better text, colors, and layout with instant preview.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🕵️</div>
+            <h3>Competitor Tracker</h3>
+            <p>Track any channel. See their top keywords, upload frequency, and why their videos go viral.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h3>AI Growth Mentor</h3>
+            <p>Chat directly with your AI coach. Ask anything about your channel — it answers with your real data.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🏆</div>
+            <h3>Achievement System</h3>
+            <p>Earn badges, unlock Creator levels, and hit growth milestones as your channel scales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section-dark" id="how">
+      <div class="section-inner">
+        <p class="section-eye">The Process</p>
+        <h2 class="section-title">How TubeMentor Works</h2>
+        <div class="steps-row">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h4>Connect YouTube</h4>
+            <p>Link your channel securely. We import your analytics, videos, and audience data.</p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h4>AI Analyzes Daily</h4>
+            <p>Every day the system fetches fresh data and runs deep analysis on your growth patterns.</p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h4>Get Your Report</h4>
+            <p>Receive a personalized report with tasks, ideas, and predictions sent to you automatically.</p>
+          </div>
+          <div class="step-arrow">→</div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h4>Grow Faster</h4>
+            <p>Act on AI recommendations. The system learns your channel over time and gets smarter.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section" id="pricing">
+      <div class="section-inner">
+        <p class="section-eye">Plans</p>
+        <h2 class="section-title">Start Free. Scale When Ready.</h2>
+        <div class="pricing-grid">
+          <div class="plan-card">
+            <div class="plan-name">Basic</div>
+            <div class="plan-price">Free</div>
+            <div class="plan-period">forever</div>
+            <ul class="plan-features">
+              <li>✓ Daily AI Report</li>
+              <li>✓ Content Ideas</li>
+              <li>✓ Video Analyzer (3/mo)</li>
+              <li>✓ 1 Channel</li>
+              <li class="dim">✗ Trend Finder</li>
+              <li class="dim">✗ Competitor Tracker</li>
+            </ul>
+            <button class="btn btn-ghost btn-block" onclick="showPage('signup')">Start Free</button>
+          </div>
+          <div class="plan-card plan-card-featured">
+            <div class="plan-badge">Most Popular</div>
+            <div class="plan-name">Pro</div>
+            <div class="plan-price">$19<span>/mo</span></div>
+            <div class="plan-period">billed monthly</div>
+            <ul class="plan-features">
+              <li>✓ Everything in Basic</li>
+              <li>✓ AI Growth Mentor Chat</li>
+              <li>✓ Trend Finder</li>
+              <li>✓ Competitor Tracker</li>
+              <li>✓ AI Script Generator</li>
+              <li>✓ Unlimited Video Analysis</li>
+            </ul>
+            <button class="btn btn-primary btn-block" onclick="showPage('signup')">Start Pro Trial</button>
+          </div>
+          <div class="plan-card">
+            <div class="plan-name">Business</div>
+            <div class="plan-price">$49<span>/mo</span></div>
+            <div class="plan-period">billed monthly</div>
+            <ul class="plan-features">
+              <li>✓ Everything in Pro</li>
+              <li>✓ Unlimited Channels</li>
+              <li>✓ Team Accounts</li>
+              <li>✓ Advanced Analytics</li>
+              <li>✓ Priority Support</li>
+              <li>✓ Revenue Predictions</li>
+            </ul>
+            <button class="btn btn-ghost btn-block" onclick="showPage('signup')">Get Business</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="logo">
+          <span class="logo-icon">▶</span>
+          TubeMentor <span class="logo-ai">AI</span>
+        </div>
+        <p class="footer-copy">© 2025 TubeMentor AI. Built to help creators grow.</p>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: SIGN UP
+  ══════════════════════════════════════════ -->
+  <main id="page-signup" class="page">
+    <div class="auth-wrapper">
+      <div class="auth-brand" onclick="showPage('landing')">
+        <span class="logo-icon">▶</span> TubeMentor <span class="logo-ai">AI</span>
+      </div>
+      <div class="auth-card">
+        <h2>Create Your Account</h2>
+        <p class="auth-sub">Join 50,000+ creators growing with AI</p>
+
+        <button class="btn btn-google" onclick="handleGoogleAuth()">
+          <svg width="18" height="18" viewBox="0 0 18 18"><path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 01-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/><path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 009 18z"/><path fill="#FBBC05" d="M3.964 10.706A5.41 5.41 0 013.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 000 9c0 1.452.348 2.827.957 4.038l3.007-2.332z"/><path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 00.957 4.962L3.964 7.294C4.672 5.163 6.656 3.58 9 3.58z"/></svg>
+          Continue with Google
+        </button>
+
+        <div class="auth-divider"><span>or</span></div>
+
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="signupName" placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="signupEmail" placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="signupPassword" placeholder="Create a password" />
+        </div>
+
+        <button class="btn btn-primary btn-block" onclick="handleSignup(event)">Create Account</button>
+
+        <p class="auth-switch">Already have an account? <a onclick="showPage('login')">Sign In</a></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: LOGIN
+  ══════════════════════════════════════════ -->
+  <main id="page-login" class="page">
+    <div class="auth-wrapper">
+      <div class="auth-brand" onclick="showPage('landing')">
+        <span class="logo-icon">▶</span> TubeMentor <span class="logo-ai">AI</span>
+      </div>
+      <div class="auth-card">
+        <h2>Welcome Back</h2>
+        <p class="auth-sub">Sign in to your creator dashboard</p>
+
+        <button class="btn btn-google" onclick="handleGoogleAuth()">
+          <svg width="18" height="18" viewBox="0 0 18 18"><path fill="#4285F4" d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 01-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z"/><path fill="#34A853" d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 009 18z"/><path fill="#FBBC05" d="M3.964 10.706A5.41 5.41 0 013.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 000 9c0 1.452.348 2.827.957 4.038l3.007-2.332z"/><path fill="#EA4335" d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 00.957 4.962L3.964 7.294C4.672 5.163 6.656 3.58 9 3.58z"/></svg>
+          Continue with Google
+        </button>
+
+        <div class="auth-divider"><span>or</span></div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="Your password" />
+        </div>
+
+        <button class="btn btn-primary btn-block" onclick="handleLogin(event)">Sign In</button>
+
+        <p class="auth-switch">Don't have an account? <a onclick="showPage('signup')">Sign Up Free</a></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: CONNECT YOUTUBE (required gate)
+  ══════════════════════════════════════════ -->
+  <main id="page-connect" class="page">
+    <div class="connect-wrapper">
+      <div class="connect-card">
+        <div class="connect-icon">📡</div>
+        <h2>Connect Your YouTube Channel</h2>
+        <p>TubeMentor AI needs access to your YouTube channel to generate personalized reports, daily tasks, trend alerts, and growth analysis. <strong>This step is required.</strong></p>
+
+        <div class="connect-perms">
+          <div class="perm-item"><span>📊</span> Read channel analytics & metrics</div>
+          <div class="perm-item"><span>🎬</span> Access your videos & metadata</div>
+          <div class="perm-item"><span>👥</span> Read subscriber & audience data</div>
+          <div class="perm-item"><span>⏱️</span> Import watch time & retention</div>
+          <div class="perm-item"><span>🔒</span> We never post or modify your content</div>
+        </div>
+
+        <button class="btn btn-youtube btn-block" onclick="handleYouTubeConnect()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M23.5 6.19a3.02 3.02 0 00-2.12-2.14C19.54 3.5 12 3.5 12 3.5s-7.54 0-9.38.55A3.02 3.02 0 00.5 6.19C0 8.04 0 12 0 12s0 3.96.5 5.81a3.02 3.02 0 002.12 2.14C4.46 20.5 12 20.5 12 20.5s7.54 0 9.38-.55a3.02 3.02 0 002.12-2.14C24 15.96 24 12 24 12s0-3.96-.5-5.81zM9.75 15.5v-7l6.5 3.5-6.5 3.5z"/></svg>
+          Connect with YouTube
+        </button>
+
+        <p class="connect-skip">
+          <a onclick="showPage('landing')">← Back to home</a>
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       PAGE: DASHBOARD (only after channel connected)
+  ══════════════════════════════════════════ -->
+  <main id="page-dashboard" class="page dashboard-page">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-icon">▶</span> TubeMentor
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" onclick="switchTab('overview')" data-tab="overview">
+          <span>🏠</span> Overview
+        </a>
+        <a class="nav-item" onclick="switchTab('report')" data-tab="report">
+          <span>📋</span> Daily Report
+        </a>
+        <a class="nav-item" onclick="switchTab('planner')" data-tab="planner">
+          <span>📅</span> Content Planner
+        </a>
+        <a class="nav-item" onclick="switchTab('analyzer')" data-tab="analyzer">
+          <span>🎬</span> Video Analyzer
+        </a>
+        <a class="nav-item" onclick="switchTab('trends')" data-tab="trends">
+          <span>🔥</span> Trend Finder
+        </a>
+        <a class="nav-item" onclick="switchTab('script')" data-tab="script">
+          <span>✍️</span> Script Generator
+        </a>
+        <a class="nav-item" onclick="switchTab('competitor')" data-tab="competitor">
+          <span>🕵️</span> Competitors
+        </a>
+        <a class="nav-item" onclick="switchTab('mentor')" data-tab="mentor">
+          <span>💬</span> AI Mentor
+        </a>
+        <a class="nav-item" onclick="switchTab('tasks')" data-tab="tasks">
+          <span>✅</span> Daily Tasks
+        </a>
+        <a class="nav-item" onclick="switchTab('achievements')" data-tab="achievements">
+          <span>🏆</span> Achievements
+        </a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-channel">
+          <div class="channel-avatar" id="sidebarAvatar">C</div>
+          <div>
+            <div class="channel-name" id="sidebarName">My Channel</div>
+            <div class="channel-level">Level 2 Rising Creator</div>
+          </div>
+        </div>
+        <button class="btn-logout" onclick="handleLogout()">Sign Out</button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <div class="dash-main">
+
+      <!-- TAB: OVERVIEW -->
+      <div class="tab-content active" id="tab-overview">
+      <div class="dash-header">
+      <div>
+      <button class="btn btn-ghost mobile-menu-btn" onclick="toggleSidebar()">☰ Menu</button>
+      
+      <h1 id="welcomeMsg">Good morning, Creator 👋</h1>
+      <p class="dash-date" id="dashDate"></p>
+    </div>
+        </div>
+        <div class="metrics-grid" id="metricsGrid">
+          <!-- filled by JS -->
+        </div>
+        <div class="overview-bottom">
+          <div class="quick-card">
+            <h3>🎯 Today's Priority Task</h3>
+            <p id="priorityTask">Loading AI recommendation...</p>
+            <button class="btn btn-primary" onclick="switchTab('tasks')">View All Tasks</button>
+          </div>
+          <div class="quick-card">
+            <h3>📣 Latest Notification</h3>
+            <div id="latestNotif" class="notif-preview">Analyzing your channel...</div>
+            <button class="btn btn-ghost" onclick="switchTab('report')">See Full Report</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: DAILY REPORT -->
+      <div class="tab-content" id="tab-report">
+        <h1>📋 Daily AI Report</h1>
+        <p class="tab-sub">Generated fresh every morning based on your real channel data.</p>
+        <div class="report-grid" id="reportGrid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- TAB: CONTENT PLANNER -->
+      <div class="tab-content" id="tab-planner">
+        <h1>📅 AI Content Planner</h1>
+        <p class="tab-sub">Your personalized upload schedule for this week.</p>
+        <div class="planner-controls">
+          <button class="btn btn-primary" onclick="generatePlan()">Generate New Plan</button>
+          <select id="plannerType" class="select-input">
+            <option value="weekly">Weekly Plan</option>
+            <option value="daily">Daily Plan</option>
+            <option value="monthly">Monthly Plan</option>
+          </select>
+        </div>
+        <div class="planner-grid" id="plannerGrid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- TAB: VIDEO ANALYZER -->
+      <div class="tab-content" id="tab-analyzer">
+        <h1>🎬 Video Analyzer</h1>
+        <p class="tab-sub">Paste any YouTube video URL for a full AI-powered audit.</p>
+        <div class="analyzer-form">
+          <input type="url" id="videoUrl" placeholder="https://youtube.com/watch?v=..." class="big-input"/>
+          <button class="btn btn-primary" onclick="analyzeVideo()">Analyze Video</button>
+        </div>
+        <div id="analyzerResult" class="analyzer-result hidden"></div>
+      </div>
+
+      <!-- TAB: TREND FINDER -->
+      <div class="tab-content" id="tab-trends">
+        <h1>🔥 Trend Finder</h1>
+        <p class="tab-sub">Live trending topics in your niche — updated daily.</p>
+        <div class="trends-grid" id="trendsGrid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- TAB: SCRIPT GENERATOR -->
+      <div class="tab-content" id="tab-script">
+        <h1>✍️ AI Script Generator</h1>
+        <p class="tab-sub">Enter a topic and get a complete, ready-to-shoot script.</p>
+        <div class="script-form">
+          <input type="text" id="scriptTopic" placeholder="e.g. Motivational Sigma Edit for 2025" class="big-input"/>
+          <select id="scriptStyle" class="select-input">
+            <option value="motivational">Motivational</option>
+            <option value="educational">Educational</option>
+            <option value="entertaining">Entertaining</option>
+            <option value="storytelling">Storytelling</option>
+          </select>
+          <button class="btn btn-primary" onclick="generateScript()">Generate Script</button>
+        </div>
+        <div id="scriptResult" class="script-result hidden"></div>
+      </div>
+
+      <!-- TAB: COMPETITORS -->
+      <div class="tab-content" id="tab-competitor">
+        <h1>🕵️ Competitor Tracker</h1>
+        <p class="tab-sub">Track any YouTube channel and understand why they grow.</p>
+        <div class="competitor-form">
+          <input type="text" id="competitorUrl" placeholder="Channel URL or @handle" class="big-input"/>
+          <button class="btn btn-primary" onclick="trackCompetitor()">Track Channel</button>
+        </div>
+        <div id="competitorResult" class="competitor-result hidden"></div>
+      </div>
+
+      <!-- TAB: AI MENTOR -->
+      <div class="tab-content" id="tab-mentor">
+        <h1>💬 AI Growth Mentor</h1>
+        <p class="tab-sub">Ask anything about your channel. Answers use your real analytics.</p>
+        <div class="chat-container">
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-msg ai-msg">
+              <div class="msg-avatar">🤖</div>
+              <div class="msg-bubble">Hey! I'm your AI Growth Mentor. I've analyzed your channel and I'm ready to help. Ask me anything — why your views dropped, what to upload next, how to improve your thumbnails, anything!</div>
+            </div>
+          </div>
+          <div class="chat-input-row">
+            <input type="text" id="chatInput" placeholder="Ask your mentor something..." class="chat-input" onkeydown="if(event.key==='Enter') sendChat()"/>
+            <button class="btn btn-primary" onclick="sendChat()">Send</button>
+          </div>
+          <div class="chat-suggestions">
+            <button class="suggestion-chip" onclick="useSuggestion('Why are my views dropping?')">Why are my views dropping?</button>
+            <button class="suggestion-chip" onclick="useSuggestion('What should I upload tomorrow?')">What to upload tomorrow?</button>
+            <button class="suggestion-chip" onclick="useSuggestion('How do I improve my CTR?')">How to improve CTR?</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB: DAILY TASKS -->
+      <div class="tab-content" id="tab-tasks">
+        <h1>✅ Daily Tasks</h1>
+        <p class="tab-sub">Complete these today to keep your channel growing.</p>
+        <div class="tasks-list" id="tasksList">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- TAB: ACHIEVEMENTS -->
+      <div class="tab-content" id="tab-achievements">
+        <h1>🏆 Achievements</h1>
+        <p class="tab-sub">Your creator journey milestones.</p>
+        <div class="level-card">
+          <div class="level-badge">🌟</div>
+          <div>
+            <h3 id="currentLevel">Level 2 — Rising Creator</h3>
+            <p>Keep posting consistently to reach Level 3: Influencer</p>
+            <div class="level-bar"><div class="level-fill" style="width: 45%"></div></div>
+            <span class="level-pct">45% to next level</span>
+          </div>
+        </div>
+        <div class="badges-grid" id="badgesGrid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+    </div><!-- end dash-main -->
+  </main>
+
+  <script src="script.js"></script>
+
+<script>
+  // Debug: Check if functions are loaded
+  console.log("Script loaded:", typeof handleSignup);
+  console.log("Script loaded:", typeof handleLogin);
+  console.log("Script loaded:", typeof handleGoogleAuth);
+</script>
+
+</body>
+</html>
